@@ -1,0 +1,1922 @@
+[
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1783320933,
+    "score": 11,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample1/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1783289761,
+    "score": 10,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample0/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1783232535,
+    "score": 13,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample2/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "soccer",
+    "created_utc": 1783148617,
+    "score": 50,
+    "body": "Why football data APIs disagree on possession stats",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample5/",
+    "link_title": "",
+    "num_comments": 36
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1783147884,
+    "score": 10,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample4/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1783122319,
+    "score": 3,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample3/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1783062866,
+    "score": 0,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample7/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "SideProject",
+    "created_utc": 1783055125,
+    "score": 12,
+    "body": "We built a free World Cup 2026 API - feedback welcome",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample10/",
+    "link_title": "",
+    "num_comments": 1
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1783051782,
+    "score": 9,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample8/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1783041178,
+    "score": 0,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample9/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1783033405,
+    "score": 4,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample6/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1782875441,
+    "score": 8,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample11/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1782863444,
+    "score": 4,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample12/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1782793884,
+    "score": 9,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample14/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1782786793,
+    "score": -1,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample13/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1782783242,
+    "score": -1,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample15/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1782694732,
+    "score": 1,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample16/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782685339,
+    "score": 8,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample17/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782597278,
+    "score": 15,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample18/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782526517,
+    "score": 0,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample19/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782452576,
+    "score": 1,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample22/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1782439036,
+    "score": 4,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample21/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782434411,
+    "score": 3,
+    "body": "Livescore latency benchmark: polling vs webhooks vs websockets",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample23/",
+    "link_title": "",
+    "num_comments": 1
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782433426,
+    "score": 13,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample20/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782370346,
+    "score": 10,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample27/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1782358651,
+    "score": 9,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample25/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782357522,
+    "score": 11,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample26/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "SideProject",
+    "created_utc": 1782346392,
+    "score": 7,
+    "body": "Livescore latency benchmark: polling vs webhooks vs websockets",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample28/",
+    "link_title": "",
+    "num_comments": 17
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782340837,
+    "score": 4,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample24/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782196755,
+    "score": 3,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample31/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782188437,
+    "score": -1,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample30/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1782169146,
+    "score": 1,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample29/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1782013002,
+    "score": 8,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample32/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1782011967,
+    "score": -2,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample33/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781850523,
+    "score": 9,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample34/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1781823212,
+    "score": 4,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample35/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1781818882,
+    "score": 5,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample36/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1781765117,
+    "score": 3,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample37/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781761185,
+    "score": 6,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample38/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781751083,
+    "score": 10,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample39/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "soccer",
+    "created_utc": 1781739153,
+    "score": 32,
+    "body": "Predictions API beta: probabilities for 1,200 leagues",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample41/",
+    "link_title": "",
+    "num_comments": 18
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1781736514,
+    "score": 10,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample40/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781658878,
+    "score": 13,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample42/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1781658789,
+    "score": 13,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample45/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781658320,
+    "score": 6,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample43/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1781656839,
+    "score": 1,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample44/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1781583865,
+    "score": 7,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample47/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781579789,
+    "score": 3,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample48/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781568152,
+    "score": 42,
+    "body": "xG data now available on our free plan",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample50/",
+    "link_title": "",
+    "num_comments": 16
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1781567149,
+    "score": 2,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample49/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781559306,
+    "score": 8,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample46/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1781495181,
+    "score": 6,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample51/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781486647,
+    "score": 5,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample54/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1781480676,
+    "score": 8,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample52/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1781478774,
+    "score": 10,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample53/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781401050,
+    "score": 8,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample55/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1781394890,
+    "score": 12,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample56/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781394121,
+    "score": 5,
+    "body": "xG data now available on our free plan",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample57/",
+    "link_title": "",
+    "num_comments": 16
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781220930,
+    "score": 9,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample59/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1781218050,
+    "score": 3,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample58/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781051984,
+    "score": 4,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample62/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1781051861,
+    "score": 4,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample60/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1781044874,
+    "score": 9,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample61/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1780983892,
+    "score": 4,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample66/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780977800,
+    "score": 1,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample63/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1780954125,
+    "score": 6,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample65/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1780954062,
+    "score": 9,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample64/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780903416,
+    "score": 8,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample70/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780890718,
+    "score": 0,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample69/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780887033,
+    "score": 5,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample68/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1780881173,
+    "score": 12,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample67/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1780807720,
+    "score": 11,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample71/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1780797999,
+    "score": 13,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample72/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "webdev",
+    "created_utc": 1780540846,
+    "score": 50,
+    "body": "Predictions API beta: probabilities for 1,200 leagues",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample77/",
+    "link_title": "",
+    "num_comments": 32
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780538345,
+    "score": 2,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample73/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1780530704,
+    "score": 14,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample75/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1780530228,
+    "score": 0,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample74/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780525437,
+    "score": 12,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample76/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1780459751,
+    "score": 0,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample80/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1780442964,
+    "score": 5,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample78/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1780436796,
+    "score": 4,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample79/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1780436740,
+    "score": 4,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample81/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780369560,
+    "score": 8,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample82/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780359911,
+    "score": 55,
+    "body": "New tutorial: build a livescore app in React in 30 minutes",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample85/",
+    "link_title": "",
+    "num_comments": 15
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1780357991,
+    "score": 7,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample84/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1780353285,
+    "score": 4,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample83/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1780281475,
+    "score": 5,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample86/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1780111190,
+    "score": 5,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample88/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1780109274,
+    "score": 8,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample87/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1780034389,
+    "score": 10,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample90/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1780018125,
+    "score": 3,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample89/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "footballtactics",
+    "created_utc": 1779951367,
+    "score": 28,
+    "body": "Free tier update: 180 calls/hour, 3 leagues, no card required",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample92/",
+    "link_title": "",
+    "num_comments": 9
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1779933626,
+    "score": 8,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample91/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779856572,
+    "score": 14,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample93/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1779849919,
+    "score": 8,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample96/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779846633,
+    "score": 4,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample95/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779842186,
+    "score": 6,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample94/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1779771906,
+    "score": 6,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample98/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779749936,
+    "score": 24,
+    "body": "New tutorial: build a livescore app in React in 30 minutes",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample99/",
+    "link_title": "",
+    "num_comments": 1
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779744938,
+    "score": -1,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample97/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1779681377,
+    "score": 11,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample102/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779677303,
+    "score": 2,
+    "body": "You can filter fixtures by date range and league in a single request, no need to loop day by day.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample101/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1779661372,
+    "score": 6,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample100/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1779602501,
+    "score": 5,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample104/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779594548,
+    "score": 8,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample103/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1779500552,
+    "score": 10,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample105/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1779348052,
+    "score": 1,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample106/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1779243443,
+    "score": 0,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample107/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779174723,
+    "score": 12,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample108/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1779172040,
+    "score": 11,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample109/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1779079309,
+    "score": 16,
+    "body": "Comparing odds feeds: what \"market coverage\" actually means",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample114/",
+    "link_title": "",
+    "num_comments": 30
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1779065895,
+    "score": 5,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample113/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1779061826,
+    "score": 9,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample110/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1779060213,
+    "score": 9,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample111/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1779054601,
+    "score": 7,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample112/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1779002205,
+    "score": 3,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample115/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1778815934,
+    "score": 7,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample116/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "algotrading",
+    "created_utc": 1778814610,
+    "score": 98,
+    "body": "Predictions API beta: probabilities for 1,200 leagues",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample118/",
+    "link_title": "",
+    "num_comments": 40
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1778796507,
+    "score": 12,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample117/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1778742787,
+    "score": 13,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample120/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1778737550,
+    "score": 14,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample121/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1778725768,
+    "score": 70,
+    "body": "Our postmortem: the derby-day outage and what we changed",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample123/",
+    "link_title": "",
+    "num_comments": 32
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1778723558,
+    "score": 10,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample122/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1778715149,
+    "score": 15,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample119/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1778568287,
+    "score": 8,
+    "body": "Livescore latency benchmark: polling vs webhooks vs websockets",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample126/",
+    "link_title": "",
+    "num_comments": 5
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1778560596,
+    "score": 3,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample125/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1778558396,
+    "score": 10,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample124/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "learnprogramming",
+    "created_utc": 1778466419,
+    "score": 2,
+    "body": "How we handle 2,000+ live fixtures without dropping events",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample127/",
+    "link_title": "",
+    "num_comments": 5
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1778382506,
+    "score": 11,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample128/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1778304108,
+    "score": 7,
+    "body": "How we handle 2,000+ live fixtures without dropping events",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample129/",
+    "link_title": "",
+    "num_comments": 40
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1778040445,
+    "score": 9,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample130/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1777964810,
+    "score": 14,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample134/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1777962397,
+    "score": 4,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample133/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1777960579,
+    "score": 6,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample131/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1777929975,
+    "score": 3,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample132/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1777872467,
+    "score": 8,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample135/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1777867438,
+    "score": 28,
+    "body": "Standings endpoint redesign - breaking changes explained",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample136/",
+    "link_title": "",
+    "num_comments": 38
+  },
+  {
+    "type": "comment",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1777704165,
+    "score": 2,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample138/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1777675743,
+    "score": 3,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample137/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1777605970,
+    "score": 27,
+    "body": "Free tier update: 180 calls/hour, 3 leagues, no card required",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample139/",
+    "link_title": "",
+    "num_comments": 19
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1777525862,
+    "score": 11,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample141/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1777514978,
+    "score": 11,
+    "body": "Ask us anything: 10 years of running a football data API",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample142/",
+    "link_title": "",
+    "num_comments": 12
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1777512620,
+    "score": 6,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample140/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "webdev",
+    "created_utc": 1777443737,
+    "score": 28,
+    "body": "We built a free World Cup 2026 API - feedback welcome",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample145/",
+    "link_title": "",
+    "num_comments": 31
+  },
+  {
+    "type": "comment",
+    "subreddit": "learnprogramming",
+    "created_utc": 1777421703,
+    "score": -1,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/learnprogramming/comments/sample144/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1777413648,
+    "score": 7,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample143/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1777356830,
+    "score": 9,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample148/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1777341871,
+    "score": 2,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample147/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1777335849,
+    "score": 5,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample146/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1777272083,
+    "score": 6,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample150/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1777239374,
+    "score": 4,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample149/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1777183571,
+    "score": 3,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample151/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1777086782,
+    "score": 2,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample152/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1777085943,
+    "score": 4,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample153/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1776928008,
+    "score": 9,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample154/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1776927539,
+    "score": 7,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample156/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1776900797,
+    "score": 8,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample155/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1776829085,
+    "score": 0,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample157/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "soccer",
+    "created_utc": 1776826058,
+    "score": 13,
+    "body": "New tutorial: build a livescore app in React in 30 minutes",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample159/",
+    "link_title": "",
+    "num_comments": 30
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1776825940,
+    "score": 8,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample158/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1776746352,
+    "score": 11,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample160/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1776648260,
+    "score": 84,
+    "body": "Our postmortem: the derby-day outage and what we changed",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample162/",
+    "link_title": "",
+    "num_comments": 7
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1776645714,
+    "score": 4,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample161/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1776547627,
+    "score": 11,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample163/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1776496105,
+    "score": 5,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample164/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1776400439,
+    "score": 98,
+    "body": "Comparing odds feeds: what \"market coverage\" actually means",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample166/",
+    "link_title": "",
+    "num_comments": 7
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1776376155,
+    "score": 4,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample165/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "footballtactics",
+    "created_utc": 1776317465,
+    "score": 8,
+    "body": "We built a free World Cup 2026 API - feedback welcome",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample170/",
+    "link_title": "",
+    "num_comments": 17
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1776317126,
+    "score": 11,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample168/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1776315318,
+    "score": 11,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample167/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1776288911,
+    "score": 4,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample169/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1776223598,
+    "score": 10,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample171/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1776209239,
+    "score": 6,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample172/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "webdev",
+    "created_utc": 1776141857,
+    "score": 6,
+    "body": "xG data now available on our free plan",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample173/",
+    "link_title": "",
+    "num_comments": 19
+  },
+  {
+    "type": "comment",
+    "subreddit": "footballtactics",
+    "created_utc": 1776063806,
+    "score": 10,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/footballtactics/comments/sample176/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1776061064,
+    "score": -2,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample177/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1776048638,
+    "score": 3,
+    "body": "That 429 usually means the hourly quota was hit. Entity-level rate limits reset on a rolling window.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample174/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "algotrading",
+    "created_utc": 1776042389,
+    "score": 11,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/algotrading/comments/sample175/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1775955798,
+    "score": 4,
+    "body": "Good question - the fixtures endpoint supports includes like lineups, events and statistics, so you can get most of this in one call.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample179/",
+    "link_title": "How do betting sites get odds data so fast?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1775954989,
+    "score": -1,
+    "body": "PRAW-style pagination works here too: pass the cursor from meta.pagination until has_more is false.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample178/",
+    "link_title": "World Cup 2026 API recommendations?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "soccer",
+    "created_utc": 1775801610,
+    "score": 7,
+    "body": "DM us your account email and we will extend the trial so you can benchmark properly.",
+    "permalink": "https://www.reddit.com/r/soccer/comments/sample181/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "post",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1775783330,
+    "score": 6,
+    "body": "We built a free World Cup 2026 API - feedback welcome",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample183/",
+    "link_title": "",
+    "num_comments": 9
+  },
+  {
+    "type": "comment",
+    "subreddit": "webdev",
+    "created_utc": 1775774399,
+    "score": 12,
+    "body": "Thanks for flagging this! The mapping issue on that fixture has been corrected, should reflect in the API within the hour.",
+    "permalink": "https://www.reddit.com/r/webdev/comments/sample182/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "dataisbeautiful",
+    "created_utc": 1775771076,
+    "score": 13,
+    "body": "Head-to-head data goes back to 2005 for the top five leagues, less deep for smaller competitions.",
+    "permalink": "https://www.reddit.com/r/dataisbeautiful/comments/sample180/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1775707847,
+    "score": 1,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample184/",
+    "link_title": "Rate limits ruining my matchday app - alternatives?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1775697113,
+    "score": 4,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample186/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1775695527,
+    "score": 8,
+    "body": "The websocket feed pushes event diffs, so you only reconcile full state on reconnect.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample185/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1775695375,
+    "score": 0,
+    "body": "We cover that league on the standard plan. The free tier includes the Scottish Premiership and Danish Superliga as trial leagues.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample187/",
+    "link_title": "What API do you use for football data?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1775616883,
+    "score": 4,
+    "body": "Fair point on the docs - we have rewritten that page, the include syntax examples were stale.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample191/",
+    "link_title": "Building a fantasy football tool, need data advice",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1775616059,
+    "score": 3,
+    "body": "Latency for livescores is typically under 15 seconds from the on-pitch event, depending on the league tier.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample188/",
+    "link_title": "Best way to get live scores into a Discord bot?",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "sportsdataapi",
+    "created_utc": 1775607996,
+    "score": -1,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/sportsdataapi/comments/sample190/",
+    "link_title": "Show r/webdev: my Champions League tracker",
+    "num_comments": null
+  },
+  {
+    "type": "comment",
+    "subreddit": "SideProject",
+    "created_utc": 1775598214,
+    "score": 7,
+    "body": "We publish xG for around 700 competitions - methodology is documented in our knowledge base.",
+    "permalink": "https://www.reddit.com/r/SideProject/comments/sample189/",
+    "link_title": "Is there a free football API that includes xG?",
+    "num_comments": null
+  }
+]
